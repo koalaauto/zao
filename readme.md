@@ -4,6 +4,8 @@
 
 ***
 
+> 运维：评论（参与人 / 话题）需要手动同步，见 [document/comment-sync.md](document/comment-sync.md)。
+
 #### TODO
   * 将「飞鱼秀段子」导入到评论
   * 统计主持人和嘉宾的出席频次
